@@ -1,0 +1,12 @@
+
+# VS Code configuration
+.vscode/
+
+# Compiled executable
+HelloWorld
+
+# Object files
+*.o
+
+# Compiled binaries
+*.out
