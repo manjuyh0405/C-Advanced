@@ -2,11 +2,17 @@
 # VS Code configuration
 .vscode/
 
-# Compiled executable
+# Linux compiled executables
+02_SumFunction
 HelloWorld
+
+# Windows executables
+*.exe
 
 # Object files
 *.o
-
-# Compiled binaries
 *.out
+
+# Build directories
+build/
+bin/
